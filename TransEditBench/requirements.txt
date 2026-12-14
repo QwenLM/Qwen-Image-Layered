@@ -1,0 +1,9 @@
+# Direct dependency versions from the recorded Python 3.12.3 evaluation environment.
+# Use a CUDA-capable PyTorch build compatible with your GPU driver.
+torch==2.11.0
+torchvision==0.26
+transformers==5.5.3
+Pillow==12.2.0
+numpy==2.4.4
+accelerate==1.13.0
+safetensors==0.7.0
